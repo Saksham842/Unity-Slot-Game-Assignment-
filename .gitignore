@@ -1,0 +1,116 @@
+# Unity .gitignore
+# Generated for Unity 2022.3 LTS (URP)
+
+# ──────────────────────────────
+# Unity auto-generated folders
+# ──────────────────────────────
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+
+# ──────────────────────────────
+# Unity cloud builds
+# ──────────────────────────────
+/[Aa]ssets/[Aa]sset[Ss]tore-5.x/
+
+# ──────────────────────────────
+# Auto-generated VS/Rider files
+# ──────────────────────────────
+ExportedObj/
+.vs/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# ──────────────────────────────
+# Unity3D generated meta files
+# ──────────────────────────────
+# Keep .meta files! They define GUIDs.
+# Remove this block if you want .meta tracked (recommended for teams):
+# *.meta
+
+# ──────────────────────────────
+# OS generated files
+# ──────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ──────────────────────────────
+# JetBrains Rider
+# ──────────────────────────────
+.idea/
+*.sln.iml
+
+# ──────────────────────────────
+# Visual Studio Code
+# ──────────────────────────────
+.vscode/
+
+# ──────────────────────────────
+# Builds
+# ──────────────────────────────
+*.apk
+*.aab
+*.unitypackage
+*.app
+
+# ──────────────────────────────
+# Crash and memory dumps
+# ──────────────────────────────
+sml-sharp/
+MemoryCaptures/
+
+# ──────────────────────────────
+# Android
+# ──────────────────────────────
+[Aa]ndroid/
+*.keystore
+
+# ──────────────────────────────
+# iOS
+# ──────────────────────────────
+[Ii][Oo][Ss]/
+
+# ──────────────────────────────
+# WebGL
+# ──────────────────────────────
+/[Bb]uild[Ww]eb[Gg][Ll]/
+
+# ──────────────────────────────
+# Addressables (if used)
+# ──────────────────────────────
+/[Aa]ssets/[Aa]ddressable[Aa]ssets[Dd]ata/*/*.bin*
+/[Aa]ssets/[Ss]tream[Ii]ng[Aa]ssets/aa.meta
+/[Aa]ssets/[Ss]tream[Ii]ng[Aa]ssets/aa/
+
+# ──────────────────────────────
+# TextMeshPro settings (optional — team preference)
+# ──────────────────────────────
+# /Assets/TextMesh Pro/
+
+# ──────────────────────────────
+# Node.js (if using npm for tooling)
+# ──────────────────────────────
+node_modules/
