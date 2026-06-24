@@ -89,9 +89,15 @@ public static class PaylineEvaluator
         // ── Standard 3-of-a-kind check with wild substitution ───
         // Collect non-wild symbols
         Symbol resolvedSymbol = null;
+        bool hasNull = false;
         foreach (Symbol s in reelSymbols)
         {
-            if (s != null && !s.IsWild)
+            if (s == null)
+            {
+                hasNull = true;
+                continue;
+            }
+            if (!s.IsWild)
             {
                 if (resolvedSymbol == null)
                     resolvedSymbol = s;          // first non-wild becomes the reference
@@ -101,7 +107,7 @@ public static class PaylineEvaluator
         }
 
         // If all three are non-wild and match (or wilds substitute)
-        if (resolvedSymbol != null)
+        if (resolvedSymbol != null && !hasNull)
         {
             result.IsWin = true;
             result.WinningSymbol = resolvedSymbol;
